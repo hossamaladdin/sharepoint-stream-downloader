@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Temporary capture payloads & auth tokens (NEVER commit!)
+*.manifest.json
+*capture*.json
+*.pac.txt
+*.token*
+.auth/
+.browser-profile/
+
+# Media & transcript outputs
+downloads/
+output/
+*.mp4
+*.m4a
+*.webm
+*.mkv
+*.vtt
+*.part
+*.ytdl
+*-Frag*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
